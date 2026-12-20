@@ -1,10 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
+
+@theme {
+  --color-ink: #152c46;
+  --color-copy: #24364b;
+  --color-muted: #52667c;
+  --color-brand: #27679e;
+  --color-soft: #eaf3fa;
+  --color-canvas: #f7f9fc;
+  --color-line: #e0e8f0;
+  --color-teal-ink: #176657;
+  --font-sans: 'Inter', 'Noto Sans Arabic', sans-serif;
+  --font-display: 'Manrope', 'Noto Sans Arabic', sans-serif;
+}
 
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+
+  body { background: #f7f9fc; color: #24364b; }
+  button:not(:disabled), summary { cursor: pointer; }
+  :where([dir='rtl']) { font-family: 'Noto Sans Arabic', 'Inter', sans-serif; }
+  ::selection { background: #d0e8fa; color: #152c46; }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
     outline: 2px solid currentColor;
