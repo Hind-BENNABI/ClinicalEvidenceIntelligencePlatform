@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Helps clinicians find evidence-based answers in official health guidelines, with precise citations and direct access to supporting passages.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
